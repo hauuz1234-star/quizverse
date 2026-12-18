@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#f6f7fb" />
+  <title>Không gian học tập — Học thông minh hơn</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/mammoth/1.8.0/mammoth.browser.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="dashboard"><span class="brand-mark">Q</span><span>Không gian học tập</span></a>
+      <div class="side-label">HỌC TẬP</div>
+      <button class="nav-item active" data-page="dashboard"><span>▦</span> Tổng quan</button>
+      <button class="nav-item" data-page="library"><span>▤</span> Thư viện đề</button>
+      <button class="nav-item" data-page="create"><span>＋</span> Tạo đề thủ công</button>
+      <button class="nav-item" data-page="documents"><span>✧</span> AI tạo đề từ tài liệu <i>AI</i></button>
+      <button class="nav-item" data-page="tutor"><span>◉</span> AI gia sư <i>AI</i></button>
+      <div class="side-label spaced">CÁ NHÂN</div>
+      <button class="nav-item" data-page="review"><span>↻</span> Sổ tay câu sai</button>
+      <button class="nav-item" data-page="stats"><span>▥</span> Thống kê học tập</button>
+      <div class="sidebar-bottom">
+        <div class="mini-profile"><div class="avatar" id="sideAvatar">HV</div><div><b id="sideName">Học viên</b><small>Không gian học tập</small></div></div>
+        <button class="nav-item" id="themeToggle"><span>◐</span> Đổi giao diện</button>
+      </div>
+    </aside>
+
+    <main class="main">
+      <header class="topbar">
+        <button class="mobile-menu" id="mobileMenu" aria-label="Mở menu">☰</button>
+        <div class="crumb">Không gian học tập <span>/</span> <b id="pageName">Tổng quan</b></div>
+        <div class="top-actions"><span class="today" id="today"></span><button class="avatar profile-edit" id="profileEdit" title="Đổi tên học viên">HV</button></div>
+      </header>
+      <div class="content" id="app"></div>
+      <footer>Học chủ động, tiến bộ mỗi ngày.</footer>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="app.js"></script>
+</body>
+</html>
